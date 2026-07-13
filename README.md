@@ -81,6 +81,10 @@ I welcome contributions, pairing sessions, and mentorship. If you'd like to coll
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nathan-Pro-FR&layout=compact)
 
+<!-- LANG_STATS_START -->
+
+<!-- LANG_STATS_END -->
+
 ---
 
 ## ⚡ Fun Facts
