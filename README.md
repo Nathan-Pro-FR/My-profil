@@ -1,1 +1,97 @@
-# My-profil
+# Hi, I'm Nathan-Pro-FR 👋
+
+> Short tagline — one compelling sentence that summarizes what you build or the value you bring.  
+> Example: "Building delightful developer tools and simple, reliable cloud services."
+
+---
+
+## 🔭 About Me
+A concise 2–3 line bio: who you are, what you do, and what excites you.  
+Example: "I'm a Senior Software Engineer focused on distributed systems, Open Source maintainer, and mentor. I enjoy turning complex problems into elegant solutions and shipping fast."
+
+- 🔧 Pronouns: (optional)
+- 📍 Location: (City, Country)
+- 💼 Role: (e.g., Backend Engineer @ Company or Freelance Software Engineer)
+- 🌱 Currently learning: (short list)
+
+---
+
+## 🛠️ Tech & Tools
+Primary languages, frameworks, platforms, and tools I use frequently:
+
+- Languages: `TypeScript` • `Go` • `Python`
+- Frameworks: `React` • `Express` • `gRPC`
+- Cloud & Infra: `AWS` • `Docker` • `Kubernetes`
+- Databases: `Postgres` • `Redis`
+- CI / DevOps: `GitHub Actions` • `Terraform`
+
+---
+
+## 🚀 Highlights — What I’m proud of
+- Built and scaled X feature that handled Y users / Z requests per second.
+- Maintainer of [project-name](https://github.com/your/project) — improved performance by 40% and added X feature.
+- Speaker at XYZ conference about topic ABC.
+
+---
+
+## ⭐ Featured Projects
+### Project One — Project-Name
+A one-sentence summary of the project and its impact.  
+Tech: `TypeScript` • `Node.js` • `Postgres`  
+Repo: https://github.com/username/project-one
+
+### Project Two — Another-Project
+A one-sentence summary describing what problem it solves.  
+Tech: `Go` • `gRPC` • `Kubernetes`  
+Repo: https://github.com/username/project-two
+
+### Project Three — Tool/Library
+Short description and why it's useful.  
+Tech: `Python` • `FastAPI`  
+Repo: https://github.com/username/project-three
+
+(Replace the links and descriptions with your top repositories and a short impact statement.)
+
+---
+
+## 💬 What I’m working on
+- Short bullets for current focus (projects, experiments, learning goals).
+- Example: "Improving observability for microservices at scale" or "Writing a guide on GraphQL schema design."
+
+---
+
+## 🤝 Collaboration & Open Source
+I welcome contributions, pairing sessions, and mentorship. If you'd like to collaborate:
+- Open an issue or pull request on any of the featured repos.
+- Ping me on Twitter / LinkedIn (links below) for collab ideas or contract work.
+
+---
+
+## 📫 Get in touch
+- Email: your.email@example.com
+- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- LinkedIn: [Your Name](https://www.linkedin.com/in/yourprofile)
+- Website / Blog: https://yourwebsite.com
+
+---
+
+## 📈 GitHub Stats (optional)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Nathan-Pro-FR&show_icons=true&theme=radical)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nathan-Pro-FR&layout=compact)
+
+---
+
+## ⚡ Fun Facts
+- Coffee preference: ☕
+- A quirky hobby or two: e.g., "I build mechanical keyboards" or "I compose chiptune music"
+
+---
+
+## 📄 Resume
+Download: https://example.com/your-resume.pdf (optional)
+
+---
+
+Thanks for visiting — have a great day! 👋
