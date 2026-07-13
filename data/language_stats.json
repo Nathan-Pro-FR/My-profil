@@ -1,0 +1,77 @@
+{
+  "owner": "Nathan-Pro-FR",
+  "repo_count": 49,
+  "total_languages": 14,
+  "languages": [
+    {
+      "language": "Python",
+      "bytes": 14365816,
+      "percent": 75.55497538988412
+    },
+    {
+      "language": "JavaScript",
+      "bytes": 2178580,
+      "percent": 11.457933074243313
+    },
+    {
+      "language": "TypeScript",
+      "bytes": 1586479,
+      "percent": 8.34386169233742
+    },
+    {
+      "language": "HTML",
+      "bytes": 535991,
+      "percent": 2.8189687807639596
+    },
+    {
+      "language": "CSS",
+      "bytes": 127422,
+      "percent": 0.6701579690377362
+    },
+    {
+      "language": "Svelte",
+      "bytes": 72999,
+      "percent": 0.3839279055562282
+    },
+    {
+      "language": "Cython",
+      "bytes": 70556,
+      "percent": 0.3710792929276461
+    },
+    {
+      "language": "PowerShell",
+      "bytes": 25697,
+      "percent": 0.13514973340838088
+    },
+    {
+      "language": "SCSS",
+      "bytes": 18355,
+      "percent": 0.09653552386312919
+    },
+    {
+      "language": "Shell",
+      "bytes": 13917,
+      "percent": 0.07319449117968777
+    },
+    {
+      "language": "Mustache",
+      "bytes": 10527,
+      "percent": 0.05536526612406217
+    },
+    {
+      "language": "Batchfile",
+      "bytes": 4341,
+      "percent": 0.022830874916363052
+    },
+    {
+      "language": "Dockerfile",
+      "bytes": 2690,
+      "percent": 0.014147674159183738
+    },
+    {
+      "language": "Go Template",
+      "bytes": 356,
+      "percent": 0.0018723315987618629
+    }
+  ]
+}

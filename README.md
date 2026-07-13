@@ -82,7 +82,27 @@ I welcome contributions, pairing sessions, and mentorship. If you'd like to coll
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nathan-Pro-FR&layout=compact)
 
 <!-- LANG_STATS_START -->
+### Language usage for `Nathan-Pro-FR`
 
+- Repositories scanned: **49**
+- Total languages: **14**
+
+| Rank | Language | Bytes | Percent |
+| --- | --- | ---: | ---: |
+| 1 | **Python** | 14,365,816 | 75.55% |
+| 2 | **JavaScript** | 2,178,580 | 11.46% |
+| 3 | **TypeScript** | 1,586,479 | 8.34% |
+| 4 | **HTML** | 535,991 | 2.82% |
+| 5 | **CSS** | 127,422 | 0.67% |
+| 6 | **Svelte** | 72,999 | 0.38% |
+| 7 | **Cython** | 70,556 | 0.37% |
+| 8 | **PowerShell** | 25,697 | 0.14% |
+| 9 | **SCSS** | 18,355 | 0.10% |
+| 10 | **Shell** | 13,917 | 0.07% |
+
+_Last updated automatically every 12 hours._
+
+![Top language badge](assets/language_badge.svg)
 <!-- LANG_STATS_END -->
 
 ---
