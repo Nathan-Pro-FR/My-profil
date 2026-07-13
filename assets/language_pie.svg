@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+<g transform="translate(0,0)">
+<path d="M 210 210 L 378.000 210.000 A 168 168 0 1 1 215.896 42.103 Z" fill="#3572A5" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 215.896 42.103 A 168 168 0 0 1 325.118 87.641 Z" fill="#f1e05a" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 325.118 87.641 A 168 168 0 0 1 370.903 161.687 Z" fill="#3178c6" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 370.903 161.687 A 168 168 0 0 1 376.898 190.789 Z" fill="#e34c26" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 376.898 190.789 A 168 168 0 0 1 377.559 197.830 Z" fill="#563d7c" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.559 197.830 A 168 168 0 0 1 377.803 201.875 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.803 201.875 A 168 168 0 0 1 377.947 205.788 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.947 205.788 A 168 168 0 0 1 377.977 207.214 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.977 207.214 A 168 168 0 0 1 377.991 208.233 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.991 208.233 A 168 168 0 0 1 377.997 209.006 Z" fill="#89e051" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.997 209.006 A 168 168 0 0 1 377.999 209.590 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 377.999 209.590 A 168 168 0 0 1 378.000 209.831 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+<path d="M 210 210 L 378.000 209.831 A 168 168 0 0 1 378.000 210.000 Z" fill="#4c1" stroke="#fff" stroke-width="1"/>
+</g>
+<rect x="280" y="8" width="12" height="12" fill="#3572A5"/>
+<text x="298" y="18" font-size="12" font-family="Verdana">Python (75.6%)</text>
+<rect x="280" y="26" width="12" height="12" fill="#f1e05a"/>
+<text x="298" y="36" font-size="12" font-family="Verdana">JavaScript (11.5%)</text>
+<rect x="280" y="44" width="12" height="12" fill="#3178c6"/>
+<text x="298" y="54" font-size="12" font-family="Verdana">TypeScript (8.3%)</text>
+<rect x="280" y="62" width="12" height="12" fill="#e34c26"/>
+<text x="298" y="72" font-size="12" font-family="Verdana">HTML (2.8%)</text>
+<rect x="280" y="80" width="12" height="12" fill="#563d7c"/>
+<text x="298" y="90" font-size="12" font-family="Verdana">CSS (0.7%)</text>
+<rect x="280" y="98" width="12" height="12" fill="#4c1"/>
+<text x="298" y="108" font-size="12" font-family="Verdana">Svelte (0.4%)</text>
+<rect x="280" y="116" width="12" height="12" fill="#4c1"/>
+<text x="298" y="126" font-size="12" font-family="Verdana">Cython (0.4%)</text>
+<rect x="280" y="134" width="12" height="12" fill="#4c1"/>
+<text x="298" y="144" font-size="12" font-family="Verdana">PowerShell (0.1%)</text>
+<rect x="280" y="152" width="12" height="12" fill="#4c1"/>
+<text x="298" y="162" font-size="12" font-family="Verdana">SCSS (0.1%)</text>
+<rect x="280" y="170" width="12" height="12" fill="#89e051"/>
+<text x="298" y="180" font-size="12" font-family="Verdana">Shell (0.1%)</text>
+<rect x="280" y="188" width="12" height="12" fill="#4c1"/>
+<text x="298" y="198" font-size="12" font-family="Verdana">Mustache (0.1%)</text>
+<rect x="280" y="206" width="12" height="12" fill="#4c1"/>
+<text x="298" y="216" font-size="12" font-family="Verdana">Batchfile (0.0%)</text>
+<rect x="280" y="224" width="12" height="12" fill="#4c1"/>
+<text x="298" y="234" font-size="12" font-family="Verdana">Other (0.0%)</text>
+</svg>

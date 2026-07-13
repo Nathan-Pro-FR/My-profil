@@ -1,77 +1,77 @@
 {
   "owner": "Nathan-Pro-FR",
-  "repo_count": 49,
+  "repo_count": 42,
   "total_languages": 14,
   "languages": [
     {
       "language": "Python",
-      "bytes": 14365816,
-      "percent": 75.55497538988412
+      "bytes": 14368685,
+      "percent": 75.55866336744302
     },
     {
       "language": "JavaScript",
       "bytes": 2178580,
-      "percent": 11.457933074243313
+      "percent": 11.45620443617798
     },
     {
       "language": "TypeScript",
       "bytes": 1586479,
-      "percent": 8.34386169233742
+      "percent": 8.342602868704939
     },
     {
       "language": "HTML",
       "bytes": 535991,
-      "percent": 2.8189687807639596
+      "percent": 2.8185434879377724
     },
     {
       "language": "CSS",
       "bytes": 127422,
-      "percent": 0.6701579690377362
+      "percent": 0.6700568634921236
     },
     {
       "language": "Svelte",
       "bytes": 72999,
-      "percent": 0.3839279055562282
+      "percent": 0.3838699830332402
     },
     {
       "language": "Cython",
       "bytes": 70556,
-      "percent": 0.3710792929276461
+      "percent": 0.3710233088520842
     },
     {
       "language": "PowerShell",
       "bytes": 25697,
-      "percent": 0.13514973340838088
+      "percent": 0.13512934360751755
     },
     {
       "language": "SCSS",
       "bytes": 18355,
-      "percent": 0.09653552386312919
+      "percent": 0.0965209597196554
     },
     {
       "language": "Shell",
       "bytes": 13917,
-      "percent": 0.07319449117968777
+      "percent": 0.07318344845646657
     },
     {
       "language": "Mustache",
       "bytes": 10527,
-      "percent": 0.05536526612406217
+      "percent": 0.05535691326444088
     },
     {
       "language": "Batchfile",
       "bytes": 4341,
-      "percent": 0.022830874916363052
+      "percent": 0.022827430462709016
     },
     {
       "language": "Dockerfile",
       "bytes": 2690,
-      "percent": 0.014147674159183738
+      "percent": 0.014145539724645764
     },
     {
       "language": "Go Template",
       "bytes": 356,
-      "percent": 0.0018723315987618629
+      "percent": 0.0018720491234103687
     }
   ]
 }

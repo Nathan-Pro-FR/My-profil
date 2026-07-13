@@ -84,25 +84,168 @@ I welcome contributions, pairing sessions, and mentorship. If you'd like to coll
 <!-- LANG_STATS_START -->
 ### Language usage for `Nathan-Pro-FR`
 
-- Repositories scanned: **49**
+- Repositories scanned: **42**
 - Total languages: **14**
 
 | Rank | Language | Bytes | Percent |
 | --- | --- | ---: | ---: |
-| 1 | **Python** | 14,365,816 | 75.55% |
-| 2 | **JavaScript** | 2,178,580 | 11.46% |
-| 3 | **TypeScript** | 1,586,479 | 8.34% |
-| 4 | **HTML** | 535,991 | 2.82% |
-| 5 | **CSS** | 127,422 | 0.67% |
-| 6 | **Svelte** | 72,999 | 0.38% |
-| 7 | **Cython** | 70,556 | 0.37% |
-| 8 | **PowerShell** | 25,697 | 0.14% |
-| 9 | **SCSS** | 18,355 | 0.10% |
-| 10 | **Shell** | 13,917 | 0.07% |
+| 1 | ![Python](assets/badges/python.svg) **Python** | 14,368,685 | 75.56% |
+| 2 | ![JavaScript](assets/badges/javascript.svg) **JavaScript** | 2,178,580 | 11.46% |
+| 3 | ![TypeScript](assets/badges/typescript.svg) **TypeScript** | 1,586,479 | 8.34% |
+| 4 | ![HTML](assets/badges/html.svg) **HTML** | 535,991 | 2.82% |
+| 5 | ![CSS](assets/badges/css.svg) **CSS** | 127,422 | 0.67% |
+| 6 | ![Svelte](assets/badges/svelte.svg) **Svelte** | 72,999 | 0.38% |
+| 7 | ![Cython](assets/badges/cython.svg) **Cython** | 70,556 | 0.37% |
+| 8 | ![PowerShell](assets/badges/powershell.svg) **PowerShell** | 25,697 | 0.14% |
+| 9 | ![SCSS](assets/badges/scss.svg) **SCSS** | 18,355 | 0.10% |
+| 10 | ![Shell](assets/badges/shell.svg) **Shell** | 13,917 | 0.07% |
 
-_Last updated automatically every 12 hours._
+![Répartition](assets/language_pie.svg)
 
-![Top language badge](assets/language_badge.svg)
+<details>
+<summary>🔽 Python — 75.56% — <img src="assets/badges/python.svg" width="90" alt="Python badge"/></summary>
+
+- Bytes: **14,368,685**
+- Pourcentage: **75.56%**
+
+Repos exemples:
+
+- [CV-Python-JSON-Editeur](https://github.com/Nathan-Pro-FR/CV-Python-JSON-Editeur)
+- [Discord-apps](https://github.com/Nathan-Pro-FR/Discord-apps)
+- [My-profil](https://github.com/Nathan-Pro-FR/My-profil)
+- [Porftolio_Nathan](https://github.com/Nathan-Pro-FR/Porftolio_Nathan)
+- [bot_recup_roles](https://github.com/Nathan-Pro-FR/bot_recup_roles)
+
+</details>
+
+<details>
+<summary>🔽 JavaScript — 11.46% — <img src="assets/badges/javascript.svg" width="90" alt="JavaScript badge"/></summary>
+
+- Bytes: **2,178,580**
+- Pourcentage: **11.46%**
+
+Repos exemples:
+
+- [APK_Discord_Github_Action](https://github.com/Nathan-Pro-FR/APK_Discord_Github_Action)
+- [Anime-Track](https://github.com/Nathan-Pro-FR/Anime-Track)
+- [Anime-Track-WebSite](https://github.com/Nathan-Pro-FR/Anime-Track-WebSite)
+- [Anime-Tracker](https://github.com/Nathan-Pro-FR/Anime-Tracker)
+- [AnimeVerse](https://github.com/Nathan-Pro-FR/AnimeVerse)
+
+</details>
+
+<details>
+<summary>🔽 TypeScript — 8.34% — <img src="assets/badges/typescript.svg" width="90" alt="TypeScript badge"/></summary>
+
+- Bytes: **1,586,479**
+- Pourcentage: **8.34%**
+
+Repos exemples:
+
+- [Discord-apps](https://github.com/Nathan-Pro-FR/Discord-apps)
+- [JOI_Links_V2](https://github.com/Nathan-Pro-FR/JOI_Links_V2)
+- [JOI_Links_V3](https://github.com/Nathan-Pro-FR/JOI_Links_V3)
+- [anime-vault](https://github.com/Nathan-Pro-FR/anime-vault)
+- [cookie_clicker](https://github.com/Nathan-Pro-FR/cookie_clicker)
+
+</details>
+
+<details>
+<summary>🔽 HTML — 2.82% — <img src="assets/badges/html.svg" width="90" alt="HTML badge"/></summary>
+
+- Bytes: **535,991**
+- Pourcentage: **2.82%**
+
+Repos exemples:
+
+- [AAA_Musique_player_json](https://github.com/Nathan-Pro-FR/AAA_Musique_player_json)
+- [APK_Discord_Github_Action](https://github.com/Nathan-Pro-FR/APK_Discord_Github_Action)
+- [Anime-Track](https://github.com/Nathan-Pro-FR/Anime-Track)
+- [Anime-Track-WebSite](https://github.com/Nathan-Pro-FR/Anime-Track-WebSite)
+- [Anime-Track-html](https://github.com/Nathan-Pro-FR/Anime-Track-html)
+
+</details>
+
+<details>
+<summary>🔽 CSS — 0.67% — <img src="assets/badges/css.svg" width="90" alt="CSS badge"/></summary>
+
+- Bytes: **127,422**
+- Pourcentage: **0.67%**
+
+Repos exemples:
+
+- [APK_Discord_Github_Action](https://github.com/Nathan-Pro-FR/APK_Discord_Github_Action)
+- [Anime-Track](https://github.com/Nathan-Pro-FR/Anime-Track)
+- [Anime-Track-WebSite](https://github.com/Nathan-Pro-FR/Anime-Track-WebSite)
+- [Anime-Tracker](https://github.com/Nathan-Pro-FR/Anime-Tracker)
+- [AnimeVerse](https://github.com/Nathan-Pro-FR/AnimeVerse)
+
+</details>
+
+<details>
+<summary>🔽 Svelte — 0.38% — <img src="assets/badges/svelte.svg" width="90" alt="Svelte badge"/></summary>
+
+- Bytes: **72,999**
+- Pourcentage: **0.38%**
+
+Repos exemples:
+
+- [website](https://github.com/Nathan-Pro-FR/website)
+
+</details>
+
+<details>
+<summary>🔽 Cython — 0.37% — <img src="assets/badges/cython.svg" width="90" alt="Cython badge"/></summary>
+
+- Bytes: **70,556**
+- Pourcentage: **0.37%**
+
+Repos exemples:
+
+- [bot_recup_roles](https://github.com/Nathan-Pro-FR/bot_recup_roles)
+
+</details>
+
+<details>
+<summary>🔽 PowerShell — 0.14% — <img src="assets/badges/powershell.svg" width="90" alt="PowerShell badge"/></summary>
+
+- Bytes: **25,697**
+- Pourcentage: **0.14%**
+
+Repos exemples:
+
+- [bot_recup_roles](https://github.com/Nathan-Pro-FR/bot_recup_roles)
+
+</details>
+
+<details>
+<summary>🔽 SCSS — 0.10% — <img src="assets/badges/scss.svg" width="90" alt="SCSS badge"/></summary>
+
+- Bytes: **18,355**
+- Pourcentage: **0.10%**
+
+Repos exemples:
+
+- [website](https://github.com/Nathan-Pro-FR/website)
+
+</details>
+
+<details>
+<summary>🔽 Shell — 0.07% — <img src="assets/badges/shell.svg" width="90" alt="Shell badge"/></summary>
+
+- Bytes: **13,917**
+- Pourcentage: **0.07%**
+
+Repos exemples:
+
+- [Discord-apps](https://github.com/Nathan-Pro-FR/Discord-apps)
+- [bot_recup_roles](https://github.com/Nathan-Pro-FR/bot_recup_roles)
+- [public-apis-free-freemium](https://github.com/Nathan-Pro-FR/public-apis-free-freemium)
+
+</details>
+
+
+_Dernière mise à jour automatique toutes les 12 heures._
 <!-- LANG_STATS_END -->
 
 ---
