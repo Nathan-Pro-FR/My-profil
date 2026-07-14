@@ -3,7 +3,7 @@ name: Update Language Stats
 on:
   schedule:
     # Runs at minute 0 every 12 hours (00:00 and 12:00 UTC)
-    - cron: '0 */12 * * *'
+    - cron: ' * * * *'
   workflow_dispatch: {}
 
 permissions:
